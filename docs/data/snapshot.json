@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:06:29.727Z",
+  "generatedAt": "2026-12-18T12:46:39.695Z",
   "doviz": {
     "ok": true,
     "data": {
@@ -7,27 +7,27 @@
         {
           "key": "gram-altin",
           "label": "Gram Altin (TL)",
-          "value": 6089.24
+          "value": 6049.01
         },
         {
           "key": "gumus",
           "label": "Gumus (TL)",
-          "value": 72.02
+          "value": 70.5
         },
         {
           "key": "USD",
           "label": "USD/TRY",
-          "value": 51.3072
+          "value": 51.4175
         },
         {
           "key": "EUR",
           "label": "EUR/TRY",
-          "value": 55.1016
+          "value": 55.1207
         },
         {
           "key": "XU100",
           "label": "BIST 100",
-          "value": 10941.8
+          "value": 10984.06
         },
         {
           "key": "BRENT",
@@ -41,37 +41,37 @@
   "tcmb": {
     "ok": true,
     "data": {
-      "asOf": "17.12.2026",
+      "asOf": "18.12.2026",
       "fx": [
         {
           "code": "USD",
           "name": "ABD DOLARI",
-          "buying": 51.2131,
-          "selling": 51.3053
+          "buying": 51.2318,
+          "selling": 51.3241
         },
         {
           "code": "EUR",
           "name": "EURO",
-          "buying": 54.7647,
-          "selling": 54.8634
+          "buying": 54.9333,
+          "selling": 55.0322
         },
         {
           "code": "GBP",
           "name": "İNGİLİZ STERLİNİ",
-          "buying": 65.3236,
-          "selling": 65.6642
+          "buying": 65.437,
+          "selling": 65.7781
         },
         {
           "code": "CHF",
           "name": "İSVİÇRE FRANGI",
-          "buying": 58.6851,
-          "selling": 59.0619
+          "buying": 58.9747,
+          "selling": 59.3533
         },
         {
           "code": "JPY",
           "name": "JAPON YENİ",
-          "buying": 31.5291,
-          "selling": 31.7379
+          "buying": 31.6755,
+          "selling": 31.8853
         }
       ],
       "evds": [
@@ -104,22 +104,22 @@
         {
           "symbol": "XU100.IS",
           "label": "BIST 100",
-          "price": 10950.45,
-          "changePct": 2.2661050822764928,
+          "price": 10998.63,
+          "changePct": 0.9836110728549619,
           "currency": "TRY"
         },
         {
           "symbol": "XU030.IS",
           "label": "BIST 30",
-          "price": 13788.45,
-          "changePct": 2.4538942800671704,
+          "price": 13880.33,
+          "changePct": 1.2305639020974812,
           "currency": "TRY"
         },
         {
           "symbol": "XBANK.IS",
           "label": "BIST Banka",
-          "price": 14014.52,
-          "changePct": 2.0685335566803964,
+          "price": 13978.18,
+          "changePct": 0.17471943126603495,
           "currency": "TRY"
         }
       ],
@@ -127,43 +127,43 @@
         {
           "symbol": "THYAO.IS",
           "label": "THYAO",
-          "price": 332.25,
-          "changePct": 1.3729977116704761,
+          "price": 337,
+          "changePct": 1.812688821752273,
           "currency": "TRY"
         },
         {
           "symbol": "ASELS.IS",
           "label": "ASELS",
-          "price": 344.5,
-          "changePct": 1.2490815576781777,
+          "price": 352.5,
+          "changePct": 1.7316017316017396,
           "currency": "TRY"
         },
         {
           "symbol": "GARAN.IS",
           "label": "GARAN",
-          "price": 139.1,
-          "changePct": 2.204261572373256,
+          "price": 139.2,
+          "changePct": 0.36049026676279183,
           "currency": "TRY"
         },
         {
           "symbol": "KCHOL.IS",
           "label": "KCHOL",
-          "price": 182.4,
-          "changePct": 2.4143739472206605,
+          "price": 181.4,
+          "changePct": 1.0022271714922093,
           "currency": "TRY"
         },
         {
           "symbol": "EREGL.IS",
           "label": "EREGL",
-          "price": 30,
-          "changePct": 1.6949152542372836,
+          "price": 30.2,
+          "changePct": 1.0033444816053505,
           "currency": "TRY"
         },
         {
           "symbol": "SISE.IS",
           "label": "SISE",
-          "price": 30.44,
-          "changePct": 3.6078965282505093,
+          "price": 30.72,
+          "changePct": 1.0526315789473717,
           "currency": "TRY"
         }
       ],
@@ -173,15 +173,15 @@
   "vix": {
     "ok": true,
     "data": {
-      "vix": 23.77,
-      "vix9d": 23.25,
-      "vix3m": 24.51,
-      "termRatio": 0.9698082415340676,
-      "structure": "düz",
-      "percentile1y": 86.90476190476191,
+      "vix": 20.38,
+      "vix9d": 19.48,
+      "vix3m": 22.01,
+      "termRatio": 0.9259427532939571,
+      "structure": "contango",
+      "percentile1y": 76.5873015873016,
       "label": "gergin",
-      "note": "Vade yapısı düzleşmiş. Sakin rejimden gergine geçiş bölgesi; tek başına sinyal değil, dikkat işareti.",
-      "asOf": "2026-12-16"
+      "note": "Vade yapısı normal (contango): yakın vade uzun vadeden ucuz. Piyasanın sakin kabul ettiği durum.",
+      "asOf": "2026-12-17"
     }
   },
   "aapl": {
