@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:32:56.272Z",
+  "generatedAt": "2027-01-01T14:58:03.689Z",
   "doviz": {
     "ok": true,
     "data": {
@@ -7,27 +7,27 @@
         {
           "key": "gram-altin",
           "label": "Gram Altin (TL)",
-          "value": 5962.82
+          "value": 5963.82
         },
         {
           "key": "gumus",
           "label": "Gumus (TL)",
-          "value": 71.63
+          "value": 70.55
         },
         {
           "key": "USD",
           "label": "USD/TRY",
-          "value": 51.8373
+          "value": 51.8371
         },
         {
           "key": "EUR",
           "label": "EUR/TRY",
-          "value": 54.8328
+          "value": 55.2795
         },
         {
           "key": "XU100",
           "label": "BIST 100",
-          "value": 11648.13
+          "value": 11762.39
         },
         {
           "key": "BRENT",
@@ -104,22 +104,22 @@
         {
           "symbol": "XU100.IS",
           "label": "BIST 100",
-          "price": 11649.4,
-          "changePct": 1.1504832029452405,
+          "price": 11762.39,
+          "changePct": 2.1315631810643554,
           "currency": "TRY"
         },
         {
           "symbol": "XU030.IS",
           "label": "BIST 30",
-          "price": 14759.33,
-          "changePct": 1.185556408709476,
+          "price": 14915.22,
+          "changePct": 2.254291668951902,
           "currency": "TRY"
         },
         {
           "symbol": "XBANK.IS",
           "label": "BIST Banka",
-          "price": 15378.02,
-          "changePct": 0.06715383564228627,
+          "price": 15537.32,
+          "changePct": 1.1037435660508743,
           "currency": "TRY"
         }
       ],
@@ -127,43 +127,43 @@
         {
           "symbol": "THYAO.IS",
           "label": "THYAO",
-          "price": 341.5,
-          "changePct": -0.4373177842565634,
+          "price": 344,
+          "changePct": 0.291545189504383,
           "currency": "TRY"
         },
         {
           "symbol": "ASELS.IS",
           "label": "ASELS",
-          "price": 403.25,
-          "changePct": 2.1532615579480607,
+          "price": 406.75,
+          "changePct": 3.0398986700443276,
           "currency": "TRY"
         },
         {
           "symbol": "GARAN.IS",
           "label": "GARAN",
-          "price": 140.3,
-          "changePct": -1.336146272855121,
+          "price": 142,
+          "changePct": -0.14064697609000865,
           "currency": "TRY"
         },
         {
           "symbol": "KCHOL.IS",
           "label": "KCHOL",
-          "price": 185.9,
-          "changePct": 0.9229098805646041,
+          "price": 186.7,
+          "changePct": 1.357220412595006,
           "currency": "TRY"
         },
         {
           "symbol": "EREGL.IS",
           "label": "EREGL",
-          "price": 32.24,
-          "changePct": 0.6870705808869504,
+          "price": 32.5,
+          "changePct": 1.499063085571506,
           "currency": "TRY"
         },
         {
           "symbol": "SISE.IS",
           "label": "SISE",
-          "price": 32.32,
-          "changePct": 0.6226650062266526,
+          "price": 32.9,
+          "changePct": 2.428393524283945,
           "currency": "TRY"
         }
       ],
@@ -173,15 +173,15 @@
   "vix": {
     "ok": true,
     "data": {
-      "vix": 16.82,
-      "vix9d": 14.8,
-      "vix3m": 19.12,
-      "termRatio": 0.8797071129707112,
+      "vix": 17.69,
+      "vix9d": 15.28,
+      "vix3m": 19.8,
+      "termRatio": 0.8934343434343435,
       "structure": "contango",
-      "percentile1y": 37.698412698412696,
+      "percentile1y": 50.79365079365079,
       "label": "normal",
       "note": "Vade yapısı normal (contango): yakın vade uzun vadeden ucuz. Piyasanın sakin kabul ettiği durum.",
-      "asOf": "2026-12-30"
+      "asOf": "2026-12-31"
     }
   },
   "aapl": {
